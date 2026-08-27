@@ -32,4 +32,4 @@ The finished app was checked against the required scenarios:
 
 ## Deployment
 
-The production URL should be added here after deployment. The project is configured for Vite and can be deployed as a static site with `npm run build`.
+The live preview is available at [https://roshantejas121.github.io/Fix-the-Broken-Form-TrackFlow/](https://roshantejas121.github.io/Fix-the-Broken-Form-TrackFlow/). The project is configured for Vite and is published as a static site through GitHub Pages.

@@ -20,6 +20,10 @@ npm run build
 
 The mock API waits 1.8 seconds before returning a bug ID. Titles containing `login` intentionally return a structured `409` field error so the error path can be verified without a real backend.
 
+## Live preview
+
+[Open the deployed TrackFlow form](https://roshantejas121.github.io/Fix-the-Broken-Form-TrackFlow/)
+
 ## Assignment scope
 
 The behavioral implementation is in `src/App.jsx`. The mock API remains in `src/api.js`, and the reproduction findings and root-cause analysis are in `BUG_REPORT.md`.
