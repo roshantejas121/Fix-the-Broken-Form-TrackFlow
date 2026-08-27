@@ -22,7 +22,7 @@ The mock API waits 1.8 seconds before returning a bug ID. Titles containing `log
 
 ## Live preview
 
-[Open the deployed TrackFlow form](https://roshantejas121.github.io/Fix-the-Broken-Form-TrackFlow/)
+[Open the public TrackFlow preview](https://5173-iwlzkn8i2vxrldtobklby-a68e7514.us3.manus.computer)
 
 ## Assignment scope
 

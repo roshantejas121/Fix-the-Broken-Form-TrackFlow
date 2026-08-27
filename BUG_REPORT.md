@@ -32,4 +32,4 @@ The finished app was checked against the required scenarios:
 
 ## Deployment
 
-The live preview is available at [https://roshantejas121.github.io/Fix-the-Broken-Form-TrackFlow/](https://roshantejas121.github.io/Fix-the-Broken-Form-TrackFlow/). The project is configured for Vite and is published as a static site through GitHub Pages.
+A temporary public preview is available at [https://5173-iwlzkn8i2vxrldtobklby-a68e7514.us3.manus.computer](https://5173-iwlzkn8i2vxrldtobklby-a68e7514.us3.manus.computer). The project is configured for Vite and can be published as a static site; GitHub Pages activation requires Pages permission not available to the current GitHub token.
